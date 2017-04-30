@@ -41,7 +41,7 @@ Chai (specifically, the `Expect` interface) is our test assertion framework. We 
 
 ### Promises
 
-Promises are an alternative to callbacks for handling asynchronous operations. Our system makes heavy use of promises, so every maintainer should have a thorough understanding of how they work. For the most part we get by using the promise features offered in ES6 itself, but in a few places we make use of Bluebird () for more advanced functionality.  
+Promises are an alternative to callbacks for handling asynchronous operations. Our system makes heavy use of promises, so every maintainer should have a thorough understanding of how they work. For the most part we get by using the promise features offered in ES6 itself, but in a few places we make use of [Bluebird](http://bluebirdjs.com/docs/getting-started.html) for more advanced functionality.  
 We found the following quite helpful:
  - [Promise MDN Page](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
  - [Understanding JavaScript Promises](https://spring.io/understanding/javascript-promises)
