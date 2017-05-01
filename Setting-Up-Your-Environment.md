@@ -26,6 +26,14 @@ Running your own local version of the system (front end and back end) will requi
 ### Setup
 
 1. Install all of the above stuff
+1. Set up ORCID account
+  1. Create / sign into your account
+  1. Near the top of the page click "Developer Tools"
+  1. Add a new redirect URI
+    1. Set application name to `ToastDos-back`
+    1. Set website URL to `http://localhost:3000`
+    1. Add a redirect URI for `http://localhost:8080/login`
+  1. Copy down your client ID and secret. You'll need this in a later setup step
 1. Clone the repository to your local machine
 1. Enter the project root directory
 1. Run `npm install` to download all of the project's dependencies
