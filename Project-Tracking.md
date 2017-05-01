@@ -28,4 +28,3 @@ Examples:
   - [Submission creation endpoint doesn't explicitly check for "Researcher" role](https://github.com/tair/toastdos-back/issues/98) - Since any logged in user is considered a 'researcher', this issue didn't affect users' ability to create submissions. Still, it's more "correct" for the endpoint to explicitly check for the researcher role.
 - P5 - Issues that don't impact functionality.  
 No examples currently. Many of these end up being created with the 'enhancement' label instead.
-
