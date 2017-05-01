@@ -14,7 +14,9 @@ We use labels to differentiate between task types:
 Examples of a 'bug' task include [Winston logging errors at 'debug' level](https://github.com/tair/toastdos-back/issues/161), [PostgreSQL improper values for bindings](https://github.com/tair/toastdos-back/issues/163), and [Submission creation endpoint doesn't explicitly check for "Researcher" role](https://github.com/tair/toastdos-back/issues/98). 
 
 Additionally, 'bug' tasks are given a priority. We break down priority as follows:
-- P1 - An issue that completely breaks a core workflow for production users
+- P1 - An issue that completely breaks a core workflow for production users  
+Examples:
+  - [PostgreSQL improper values for bindings](https://github.com/tair/toastdos-back/issues/163)
 - P2 - An issue that significant inconvenience to users or maintainers of the system, possibly preventing a less important workflow
 - P3 - An issue in functionality that causes a minor inconvenience to users or maintainers of the system, but doesn't prevent any workflows
 - P4 - The system does something it shouldn't do (or vice versa) that doesn't impact functionality
