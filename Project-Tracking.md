@@ -21,6 +21,7 @@ Examples:
   - [Crash can occur when attempting to validate gene, causes application crash](https://github.com/tair/toastdos-back/issues/155) - This was almost a P1. We marked it P2 because the issue only came up for a small subset of submissions.
 - P3 - An issue in functionality that causes a minor inconvenience to users or maintainers of the system, but doesn't prevent any workflows.  
 Examples:
+  - [Winston logging errors at 'debug' level](https://github.com/tair/toastdos-back/issues/161) - Logging errors at the debug level makes it more difficult to search logs for them. This doesn't break anything, but it is annoying for maintenance.
   - [500 reporting internal error to client](https://github.com/tair/toastdos-back/issues/44) - Reporting the complete error stack trace to the client doesn't affect functionality in itself, but it is a security issue. If this had come up when the project was in production, this would probably have been a P2.
 - P4 - The system does something it shouldn't do (or vice versa) that doesn't impact functionality.  
 Examples:
