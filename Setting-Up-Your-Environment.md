@@ -33,7 +33,10 @@ Running your own local version of the system (front end and back end) will requi
 5. Run `npm install` to download all of the project's dependencies
 6. Run `node scripts/generate_orcid_file.js`.
 7. Edit the created `resources/orcid_app_info.json` with the client and secret information from your ORCID account
-   - Set "authUrl": to the url provided by the “Authorize URL” information on the ORCID site.
+   - Set "authUrl": to the url provided by the “Authorize URL” information on the ORCID site
+   - Set "client_id": to the “Client ID” that is found on the ORCID site
+   - Set “client_secret:” to the “Client Secret” that is found on the ORCID site
+
 8. Run `node scripts/gen_jwt_keys.js` to generate your own public / private key pair for JSON Web Token encryption
 9. Run `npm run migrate` to create the SQLite3 database file
 10. Run `npm run seed` to add some required values to the database
