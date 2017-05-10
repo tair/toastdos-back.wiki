@@ -25,10 +25,10 @@ synonym: "蜜腺表皮 (Japanese)" EXACT Japanese [NIG:Yukiko_Yamazaki]
 is_a: PO:0006035 ! shoot system epidermis
 relationship: part_of PO:0009035 ! nectary
 ```
-This information maps to our system as follows:
+These are the fields we care about:
 - id - The external ID for a keyword. This never changes, and can be used to uniquely identify a keyword.
 - name - The name of the keyword.
 - namespace - The name of the keyword type.
 - synonym - Another name for the keyword. We only care about the part in the double quotes.
 
-We currently ignore every other field.
+Sometimes a term will not specify a value for `namespace` (like in the evidence code ontology file). When this happens, we use the `default-namespace` value from the header as the keyword type name.
