@@ -35,6 +35,9 @@ Bookshelf is a further level of database abstraction on top of Knex. It gives us
 
 We use Mocha for our testing framework. It gives us hooks for running tasks before and after tests, and allows us to group related tests together. Test names also support tags, which allow us to run a subset of the tests (for example, ignore tests that make use of an external API). Mocha supports returning promises from tests, which is a feature we make good use of.
 
+### Winston [https://www.npmjs.com/package/winston](https://www.npmjs.com/package/winston)
+Winston is our the logging library for our system. It gives us the option for logging on the console and on a file that can be found in the `./logs` folder. The settings for the `logger` can be found in the `./configs`.
+
 ### Chai [http://chaijs.com/](http://chaijs.com/)
 
 Chai (specifically, the `Expect` interface) is our test assertion framework. We also the `chai-http` and `chai-subset` plugins. `chai-http` lets us easily test our server REST endpoints from a client's perspective. It also returns a promise, which is useful for Mocha since tests can reject the moment an error happens with a clearer error (rather than failing on timeout). `chai-subset` lets us easily test the values of nested objects. This is useful since base Chai doesn't support the use of the `deep` operator for `contains()`.
