@@ -1,6 +1,6 @@
 # Logger
 We are using Winston as our logging library for our project. The logger can be found in `app/services/logger.js`. The logger has different configurations depending on what environment has been ran. These settings can be found in the `config` folder. An example of the logger config is found below.
-'''
+```
 	logger: {
 		level: 'debug',
 		levels: {
@@ -14,7 +14,7 @@ We are using Winston as our logging library for our project. The logger can be f
 		json: false,
 		timestamp: tsFormat
 	}
-'''
+```
 Our `logger` doesn't use the Winston's customization level. The customized setting can be found in `levels`. Above this there is `level`. That means this development environment will output any log that has a level of debug or blow. In this cause `debug, info, warn` and `error` will be logged. The `name` is to define this transport which is unique for Winston's setup. In this transport we have a `filename`. This defines where the logs would be found. `json` is set false so it doesn't output in a json format. `timestamp` places a time stamp for each log with `tsFormat` being defined as `const tsFormat = () => (new Date()).toLocaleTimeString()`. This time setting is received from the system.
 
 [Documentation for Winston can be found here](https://www.npmjs.com/package/winston).
