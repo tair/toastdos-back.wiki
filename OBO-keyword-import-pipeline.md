@@ -33,6 +33,20 @@ These are the fields we care about:
 
 Sometimes a term will not specify a value for `namespace` (like in the evidence code ontology file). When this happens, we use the `default-namespace` value from the header as the keyword type name.
 
+# Update Operations
+The following rules are applied on a per-OBO-term basis. Note that when updating, Initial import / standard update always happen before the deleted keyword check.  
+- **Initial Import** - There is no keyword in our system with an `external_id` matching the one in the OBO term, so we simply add the new keyword. A new keyword type is also added, if necessary (this will almost never happen after initial import).
+- **Standard Update** - A keyword matching the OBO term's `external_id` already exists in our system.
+  - Update name
+  - Add new synonyms
+  - Delete old synonyms not in new term's synonym list
+  - Set keyword `is_obsolete` flag to true if `is_obsolete` appears in the OBO term.
+- **Deleted Keyword** - When a term is removed entirely from a new OBO file (not just obsoleted), this means the term has been merged into another term. The deleted term's `external_id` will never be used again in the OBO file, and it's name is added as a synonym of the term it was merged into.
+  1. Get deleted keyword from our system using `external_id`.
+  1. Get keyword that has a synonym matching deleted keyword name.
+  1. Batch update all annotations pointing at the old keyword to point at the new keyword
+  1. Delete the old keyword
+
 # Import Pipeline
 ![OBO Import Pipeline Architecture Diagram](https://raw.githubusercontent.com/wiki/tair/toastdos-back/images/obo_import_architecture.png)
 
