@@ -34,14 +34,13 @@ These are the fields we care about:
 Sometimes a term will not specify a value for `namespace` (like in the evidence code ontology file). When this happens, we use the `default-namespace` value from the header as the keyword type name.
 
 # Import Pipeline
-### Overview
-Place diagram here
+![OBO Import Pipeline Architecture Diagram](https://raw.githubusercontent.com/wiki/tair/toastdos-back/images/obo_import_architecture.png)
 
 ### CLI tool
-See OBO CLI page. This tool allows us to manually run the OBO import process on some OBO file. If the specified operation downloads a file, then the full update routine is run. If we ask to import a specific file, then just the import is run.
+[See OBO CLI page](https://github.com/tair/toastdos-back/wiki/OBO-Import-CLI). This tool allows us to manually run the OBO import process on some OBO file. If the specified operation downloads a file, then the full update routine is run. If we ask to import a specific file, then just the import is run.
 
 ### Daemon
-This is a cron task implemented in native JavaScript (because you *can* just use JavaScript for everything) that periodically downloads OBO files and runs the update process on them. A single instance of this should be running at all times in production to ensure keywords are up to date.
+This is a cron task implemented in native JavaScript (because [you *can* just use JavaScript for everything](https://raw.githubusercontent.com/wiki/tair/toastdos-back/images/js_in_2017.jpg)) that periodically downloads OBO files and runs the update process on them. A single instance of this should be running at all times in production to ensure keywords are up to date.
 
 ### Downloader
 The downloader handles downloading and caching obo files. Users should not have to call this directly.
