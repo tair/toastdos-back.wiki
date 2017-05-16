@@ -32,3 +32,26 @@ These are the fields we care about:
 - synonym - Another name for the keyword. We only care about the part in the double quotes.
 
 Sometimes a term will not specify a value for `namespace` (like in the evidence code ontology file). When this happens, we use the `default-namespace` value from the header as the keyword type name.
+
+# Import Pipeline
+### Overview
+Place diagram here
+
+### CLI tool
+See OBO CLI page. This tool allows us to manually run the OBO import process on some OBO file. If the specified operation downloads a file, then the full update routine is run. If we ask to import a specific file, then just the import is run.
+
+### Daemon
+This is a cron task implemented in native JavaScript (because you *can* just use JavaScript for everything) that periodically downloads OBO files and runs the update process on them. A single instance of this should be running at all times in production to ensure keywords are up to date.
+
+### Downloader
+The downloader handles downloading and caching obo files. Users should not have to call this directly.
+
+### Parser
+The OBO parser (located in `app/lib/` instead of `app/services/obo_importer/`) is a Transform stream that transforms an OBO term into JSON. The standard filestream sometimes splits chunks in the middle of a line. The OBO parser doesn't account for this, so when we pipe input into the OBO parser, we make sure chunks are always split on lines. We accomplish this using the `LineStream` from the `byline` module.
+
+### Importer
+The importer contains the logic for adding / updating keywords, keyword types, and synonyms in the database using the JSON form of an OBO term. There is a second function for checking for deleted terms between OBO files, but this function obviously needs two OBO files to compare.
+
+### Updater
+The updater encapsulates the entire update process into a single function. Given a URL, this module downloads the specified OBO file, checks for differences between the downloaded file and the cached file, then runs the import / update / deleted terms check if the new file is different.
+
