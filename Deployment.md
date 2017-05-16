@@ -1,4 +1,4 @@
-Deploying the toast dos front end is a relatively simple process.
+Deploying the goat back end is a relatively simple process.
 
 ### Logging into AWS
 
@@ -15,7 +15,7 @@ From the management console you should be able to view the main ec2 instance. On
 
 The ec2 instance has been set up so that you can push code to it via git and have it deploy. The setup is very simple and significant changes to the code may require more fiddling. 
 
-For deploying a simply change, add a new remote to your local git project, call it what you want, such as `prod` and set its url to `<elasticEC2Address>:deployment-remotes/toastdos-front.git`, replacing `<elasticEC2Address>` with whatever the elastic IP of the ec2 instance is, it will be the same IP you use for connecting via SSH.
+For deploying a simply change, add a new remote to your local git project, call it what you want, such as `prod` and set its url to `<elasticEC2Address>:deployment-remotes/toastdos-back.git`, replacing `<elasticEC2Address>` with whatever the elastic IP of the ec2 instance is, it will be the same IP you use for connecting via SSH.
 
 If you want to push changes just push to that remote `git push prod master`. 
 
