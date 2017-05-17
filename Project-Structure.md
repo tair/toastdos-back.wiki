@@ -1,0 +1,19 @@
+- **/(Project root)** - Project configuration stuff. You shouldn't need to place files here
+- **/app** - Application code
+  - **/controllers** - endpoint handlers
+  - **/lib** - non endpoint code and helper modules
+  - **/middleware** - middleware handlers
+  - **/models** - Bookshelf models for database tables
+  - **/routes** - endpoint route setup
+  - **/services** - daemons and scripts that directly interact with the system
+  - **/views** - Don't mess with this
+- **/bin** - Application "main". Shouldn't need to mess with this
+- **/config** - Config based on environment variables
+- **/migrations** - Database schema creation files
+- **/public** - Don't put anything here
+- **/resources** - Things like JWT encryption keys and downloaded OBO files. Don't commit anything in this folder.
+- **/scripts** - Environment setup scripts
+- **/seeds** - Test and production data seeds
+- **/test** - Automated tests
+  - **/controllers** - endpoint tests
+  - **/lib** - unit tests
