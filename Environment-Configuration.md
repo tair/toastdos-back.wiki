@@ -8,7 +8,7 @@ You should not include any configuration file directly. Instead, `require()` the
 
 ### `NODE_ENV` values
 - production - Use Amazon's PostgreSQL server. This likely won't work properly when run on your local machine.
-- staging - Use your local PostgreSQL instance. See [Setting up local PostgreSQL] for more info on this.
+- staging - Use your local PostgreSQL instance. See [Setting up local PostgreSQL](https://github.com/tair/toastdos-back/wiki/Setting-up-local-PostgreSQL) for more info on this.
 - test - Use a SQLite3 memory database.
 - development - Use a SQLite3 database file.
 
