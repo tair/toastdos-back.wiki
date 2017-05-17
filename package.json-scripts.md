@@ -2,8 +2,8 @@ The following scripts can be run with `npm run <name>`. For example, `npm run mi
 
 You can also prepend `NODE_ENV=<name>` to run the command with a different environment config. For example `NODE_ENV=staging npm run migrate` will run the database migration on your local PostgreSQL server, instead of the SQLite database. See [Environment Configuration] for more details.
 
-- **start** - Start a local instance of the server.
-- **test** - Run the automated tests.
+- **start** - Start a local instance of the server. Also works with `npm start`.
+- **test** - Run the automated tests, automatically using the `test` environment. Also works with `npm test`.
 - **docs** - Run the documentation generation tool.
 - **coverage** - Run the code coverage tool
 - **migrate** - Run the database migration files. This is necessary for fresh databases.
