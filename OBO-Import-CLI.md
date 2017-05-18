@@ -1,4 +1,4 @@
-We wrote a CLI tool to make manually importing OBO files not a complete nightmare. The CLI tool is located at `app/services/obo_import/cli.js`. You can either use the npm task (recommended), or run this file directly (by doing `node app/services/obo_import/cli.js <...>` from the project root, not recommended).
+We wrote a CLI tool to make manually importing OBO files more manageable. The CLI tool is located at `app/services/obo_import/cli.js`. You can either use the npm task (recommended), or run this file directly (by doing `node app/services/obo_import/cli.js <...>` from the project root, not recommended).
 
 ### Usage
 Shortcuts for downloading and running keyword import with the go, po, and eco OBO files.  
