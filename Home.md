@@ -1,3 +1,8 @@
+Welcome to the toastdos-back wiki!
+
+
+If you're looking for the frontend documentation, go [here](https://github.com/tair/toastdos-front/).
+
 ### Setup
 - [Setting Up Your Environment](https://github.com/tair/toastdos-back/wiki/Setting-Up-Your-Environment)
 - [Setting up local PostgreSQL](https://github.com/tair/toastdos-back/wiki/Setting-up-local-PostgreSQL)
