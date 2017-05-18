@@ -4,7 +4,7 @@ Our system follows the very common client-server architecture. The architecture 
 
 - **[Client](https://github.com/tair/toastdos-front)**
 - **Server** - You are here
-- **Ontology Resources** - We download OBO files from these sources, then import them into our own database. [More information](https://github.com/tair/toastdos-back/wiki/OBO-keyword-import-pipeline).
+- **[Ontology Resources](https://github.com/tair/toastdos-back/wiki/OBO-keyword-import-pipeline)** - We download OBO files from these sources, then import them into our own database.
 - **Gene Locus Resources** - These databases have millions of records and are constantly updated. We call out to their APIs to reference/verify locus information as needed, rather than duplicate the information in our system.
   - RNA Central - Contains information on RNA sequence loci.
   - UniProt - Contains information on protein sequence loci.
