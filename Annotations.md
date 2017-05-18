@@ -8,7 +8,7 @@ In our system, **annotation type** and **annotation format** are two distinct co
 
 Toward the beginning of the project, we were using "annotation type" to refer to what is really annotation format. That *should* have been fixed everywhere, but we may have missed a few instances.
 
-We also use "Gene" and "Locus" interchangeably. This is probably not biologically accurate, but it gets the concept across within the context of our system.
+"Gene" and "Locus" are used interchangeably in this documentation and system.
 
 ### Formats
 - **Gene to Term** - Relates a locus to a keyword
