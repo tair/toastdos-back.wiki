@@ -16,7 +16,7 @@ The following is also recommended:
 
 ### ORCID setup
 Running your own local version of the system (front end and back end) will require an [ORCID](https://orcid.org/) account with a redirect added. This is because we do user logins through ORCID.
-(if you have access to the project Google Drive, the data for this is stored in the ORCID/AmazonSES Auth Info file, and you only need to create your ORCID account and then move to the next section)
+- (if you have access to the project Google Drive, the data for this is stored in the ORCID/AmazonSES Auth Info file, and you only need to create your ORCID account and then move to the next section)
 - Create / sign into your account
 - Near the top of the page click "Developer Tools"
 - Add a new redirect URI
