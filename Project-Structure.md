@@ -11,7 +11,6 @@
 - **/config** - Config based on environment variables
 - **/migrations** - Database schema creation files
 - **/public** - Shouldn't need to put anything here
-- **/resources** - Things like JWT encryption keys and downloaded OBO files. Don't commit anything in this folder.
 - **/scripts** - Environment setup scripts
 - **/seeds** - Test and production data seeds
 - **/test** - Automated tests
