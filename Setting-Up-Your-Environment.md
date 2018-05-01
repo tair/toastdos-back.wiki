@@ -36,7 +36,6 @@ Running your own local version of the system (front end and back end) will requi
 1. Run `npm install` to download all of the project's dependencies
 1. Run `node scripts/generate_orcid_file.js`.
 1. Edit the created `resources/orcid_app_info.json` with the client and secret information from your ORCID account (or the Drive file)
-- Set "authUrl": to the url provided by the “Authorize URL” information on the ORCID site
 - Set "client_id": to the “Client ID” that is found on the ORCID site
 - Set “client_secret:” to the “Client Secret” that is found on the ORCID site
 
