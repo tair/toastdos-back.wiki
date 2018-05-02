@@ -30,24 +30,22 @@ Running your own local version of the system (front end and back end) will requi
 1. Install all of the above tools
 1. Set up ORCID account from https://orcid.org/
 1. Clone the repository to your local machine
-1. Still in the folder you cloned to, create a folder named "resources"
+1. Above the project root, create a folder named "resources"
 1. Run `export RESOURCEROOT=dirpath` where dirpath is the path to the resources folder
 1. Enter the project root directory
 1. Run `npm install` to download all of the project's dependencies
 1. Run `node scripts/generate_orcid_file.js`.
 1. Edit the created `resources/orcid_app_info.json` with the client and secret information from your ORCID account (or the Drive file)
-- Set "client_id": to the “Client ID” that is found on the ORCID site
-- Set “client_secret:” to the “Client Secret” that is found on the ORCID site
-
+    - Set "client_id": to the “Client ID” that is found on the ORCID site
+    - Set “client_secret:” to the “Client Secret” that is found on the ORCID site
 1. Run `node scripts/generate_aws_config.js`.
 1. Edit the created `resources/aws_ses_config.json` with the client and secret information from your AWS SES account (or the Drive file)
-- Set "accessKeyId": to the AWS Access Key provided
-- Set "secretAccessKey": to the AWS Secret Access Key provided
-
+    - Set "accessKeyId": to the AWS Access Key provided
+    - Set "secretAccessKey": to the AWS Secret Access Key provided
 1. Run `node scripts/gen_jwt_keys.js` to generate your own public / private key pair for JSON Web Token encryption
 1. Run `npm run migrate` to create the SQLite3 database file
 1. Run `npm run seed` to add some required values to the database
 1. Your local server should be set up now. Run `npm start` to verify your server starts without errors.
 
-Note: The entirety of the `resources` directory is ignored by git.  
+Note: The entirety of the `resources` directory should be outside the project directory
 **You should never commit anything from the `resources` directory!**
