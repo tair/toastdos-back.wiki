@@ -1,7 +1,5 @@
-Welcome to the toastdos-back wiki!
+Welcome to the toastdos wiki!
 
-
-If you're looking for the frontend documentation, go [here](https://github.com/tair/toastdos-front/wiki).
 
 ### Setup
 - [Setting Up Your Environment](https://github.com/tair/toastdos-back/wiki/Setting-Up-Your-Environment)
