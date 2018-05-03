@@ -1,4 +1,4 @@
-Welcome to the toastdos wiki!
+Welcome to the GOAT (previously known as toastdos) wiki!
 
 
 ### Setup
