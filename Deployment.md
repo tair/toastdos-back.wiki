@@ -20,13 +20,22 @@ Information about the Travis builds can be quickly accessed by navigating to the
 If you SSH into the server you'll see a few files and directories in the `ec2-user` home directory. These are used as part of the deployment process. What they mean and their role in the deployments is explained here.
 
 * **db_env_vars**
-  * This is a text file that contains the values of the environment variables that the server reads from to connect to the database. The database is provided by the AWS RDS service. The host, port, user, and database name are defined here. If you want to manually run any scripts that touch the database, make sure you `source` this file to set the proper variables. 
+  * This is a text file that contains the values of the environment variables that the server reads from to connect to the database. The database is provided by the AWS RDS service. The host, port, user, and database name are defined here. If you want to manually run any scripts that touch the database, make sure you `source` this file to set the proper variables.
+* **backend-deployment/**
+  * This is where the backend is deployed, changing files in this directory may affect the backend instance currently running so use caution if you need to modify anything in this directory.
+    * If you need to run scripts for the backend, this is where you run them from.
+* **codedeploy-landingpad/**
+  * This folder contains the drop locations for the files to deployed by CodeDeploy. The `after-install` scripts expect the deployment files to be in the corresponding directories for front and back.
+  * **front/**
+    * This is where the front-end files taken from S3 are placed by CodeDeploy.
+  * **back/**
+    * This is where the back-end files taken from S3 are placed by CodeDeploy.
 * **resources/**
-  * This folder contains the resource files (configuration, etc.).
+  * This folder contains the resource files (configuration, etc.) which persist across deployments.
 
 ### Managing the Deployed Instances
 
-The frontend is built in its deployment working directory, and the resulting static files are copied to an nginx web root. That is because the frontend is served as "compiled" static files in production.
+The frontend is built by Travis, and the resulting static files are copied to an nginx web root by the CodeDeploy `after-install` script. That is because the frontend is served as "compiled" static files in production.
 
 #### Nginx configuration
 
