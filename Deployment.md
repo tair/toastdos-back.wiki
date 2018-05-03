@@ -1,4 +1,4 @@
-Deploying the toast dos front end is a relatively simple process. GOAT is automatically deployed from the `development` branch to an AWS EC2 instance via Travis CI.
+Deploying GOAT is a relatively simple process. GOAT is automatically deployed from the `development` branch to an AWS EC2 instance via Travis CI.
 
 ### Deploying changes
 
