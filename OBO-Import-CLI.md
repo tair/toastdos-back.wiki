@@ -2,9 +2,10 @@ We wrote a CLI(Command Line Interface) tool to make manually importing OBO files
 
 ### Usage
 Shortcuts for downloading and running keyword import with the go, po, and eco OBO files.  
-`npm run import go`  
+`npm run import go`  <= this may take a while (~20mins).  
 `npm run import po`  
 `npm run import eco`  
+`npm run import ecomap`  
 
 Import the specified OBO file. Note that since we're only providing a single file here, we can only run the import / update, not a deleted terms check (which requires another OBO file to diff against).  
 `npm run import <filepath>`
