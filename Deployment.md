@@ -1,7 +1,19 @@
 Deploying GOAT is a relatively simple process. GOAT is automatically deployed from the `development` branch to an AWS EC2 instance via Travis CI.
 
 ### Deploying changes
+To deploy changes, merge into the `development` branch on either `toastdos-front` or `toastdos-back`, and the front-end or back-end will be deployed correspondingly.
 
+[Travis CI](https://travis-ci.org/tair/) will run the tests/build as described in the `.travis.yml` files in each repository and will deploy to AWS if everything passed and it is on the `development` branch. For more information see the [Travis documentation](https://docs.travis-ci.com/user/for-beginners).
+
+The AWS deployment happens in three stages.
+1. The files necessary for deployment are uploaded by Travis to [AWS S3](https://aws.amazon.com/s3/).
+1. Next, Travis initiates an [AWS CodeDeploy](https://aws.amazon.com/codedeploy/) deployment using the files deployed to the S3 bucket in the previous step.
+1. From this point, CodeDeploy will automate the deployment on the AWS EC2 instance as defined in the `appspec.yml` file in the deployed repository.
+   * Currently the only hook defined for each repository is the `after-install` script located in the `server-scripts` directory. 
+   * Travis is configured to wait to receive the deployment status from CodeDeploy before considering the deployment complete. 
+      * Note that a successful status from CodeDeploy only indicates that everything was run successfully, not necessarily that everything in the deployment completed correctly. To debug an issue should it arise, either trigger a new deployment with fixes or ssh into the EC2 instance to resolve the issue.
+
+Information about the Travis builds can be quickly accessed by navigating to the Travis build tag on the README of each repository.
 
 ### Server Structure
 
