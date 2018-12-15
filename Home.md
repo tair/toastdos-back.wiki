@@ -11,7 +11,7 @@ Welcome to the GOAT (previously known as toastdos) wiki!
 - [Technology](https://github.com/tair/toastdos-back/wiki/Technology)
 - [Architecture](https://github.com/tair/toastdos-back/wiki/Architecture)
 - [Project Structure](https://github.com/tair/toastdos-back/wiki/Project-Structure)
-- [Implementation] (https://github.com/tair/toastdos-back/wiki/Implementation)
+- [Implementation](https://github.com/tair/toastdos-back/wiki/Implementation)
 - [Annotations](https://github.com/tair/toastdos-back/wiki/Annotations)
 - [OBO keyword import pipeline](https://github.com/tair/toastdos-back/wiki/OBO-keyword-import-pipeline)
 - [Authentication Middleware](https://github.com/tair/toastdos-back/wiki/Authentication-Middleware)
