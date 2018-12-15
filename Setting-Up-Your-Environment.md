@@ -9,6 +9,7 @@ You'll need a JavaScript editor. This team prefers VS Code. We have automatic li
 You'll also need:
 - NodeJS v8+
 - NPM
+- Angular CLI
 - Unix diff command (used for import)
 - BCrypt libraries
 
@@ -61,7 +62,7 @@ Note: The entirety of the `resources` directory should be outside the project di
 
 ### Setting Up Your Environment
 
-Before getting started you must have NodeJS and NPM installed. (They usually come packaged together).
+Before getting started you must have NodeJS and NPM installed. (They usually come packaged together).  You will also need Angular CLI.
 
 After cloning the repo, cd into the project directory and run `npm install`. This will install all required dependencies for the project to run, the first install might take a few minutes.
 
@@ -78,8 +79,8 @@ Running `node ./scripts/generate_orcid_file.js` will generate a boilerplate orci
 
 ### Starting the Development Server
 
-Once you've installed all the dependencies, simply run `npm start` in the project root and the development server will start.
+Once you've installed all the dependencies, simply run `ng serve` in the project root and the development server will start.
 
-Once your frontend is done compiling you'll be able to browse it at [http://localhost:8080](http://localhost:8080). As you save changes to your code, it should automatically refresh your browser to reflect your changes, you do not need to restart the development server each time you change your code.
+Once your frontend is done compiling you'll be able to browse it at [http://localhost:4200](http://localhost:4200). As you save changes to your code, it should automatically refresh your browser to reflect your changes, you do not need to restart the development server each time you change your code.
 
 **The default development expects the backend to also be running locally at port 3000. See the config folder for where this is set.**
