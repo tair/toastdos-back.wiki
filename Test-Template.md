@@ -12,7 +12,7 @@ This section is optional.  Any additional notes to keep in mind when performing 
 
 # Steps
 1. The steps to follow</br>
-
+This section lists the step to follow in the number and then the result the user should see beneath it.
 
 
 # Suggested Extra Steps
