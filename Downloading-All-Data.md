@@ -1,5 +1,5 @@
 # Results
-At the end of this test, the submission should be fully curated with no errors.
+At the end of this test, the user should be able to have any files downloaded and those files should contain correct information
 
 # Pre-conditions
 1. The user is on the website
