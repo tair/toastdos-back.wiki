@@ -23,7 +23,7 @@ The text should enter correctly
 8. Enter "Something" into the Full Gene Name textbox  
 The text should enter correctly
 9. Click the dropdown next to Annotation 1 and select "Protein Interaction"  
-Subcellular Location should now be selected. The displayed fields below should be Gene 1, Gene 2, and Method
+Protein Interaction should now be selected. The displayed fields below should be Gene 1, Gene 2, and Method
 10. Click on the Gene 1 dropdown and select AT2G23380  
 The gene you entered should be available
 10. Click on the Gene 2 dropdown and select AT2G23390  
