@@ -10,7 +10,7 @@ These links give basic examples of what functionality there is, but the tester i
 - [Submit a Basic Anatomical Location Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Anatomical-Location-Annotation)
 - [Submit a Basic Temporal Expression Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Temporal-Expression-Annotation)
 - [Submit a Basic Protein Interaction Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Protein-Interaction-Annotation)
-- [Submit a Basic Comment Annotation]
+- [Submit a Basic Comment Annotation] (https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Comment-Annotation)
 - [Submit a Complex Annotation]
 
 ## Curation
