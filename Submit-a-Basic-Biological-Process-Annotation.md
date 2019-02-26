@@ -17,7 +17,7 @@ The text should enter correctly
 5. Enter "Curly Leaf" into the Full Gene Name textbox  
 The text should enter correctly
 6. Click the dropdown next to Annotation 1 and select "Biological Process"  
-Subcellular Location should now be selected. The displayed fields below should be Gene, Biological Process (Go Process), and Method
+Biological Process should now be selected. The displayed fields below should be Gene, Biological Process (Go Process), and Method
 7. Click on the Gene dropdown and select the gene you entered  
 The gene you entered should be the only gene available
 8. Enter "muta" into the Biological Process (Go Process) textbox.  Select a dropdown item  
