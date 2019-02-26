@@ -33,3 +33,4 @@ A green textbox should appear at the top with a checkmark saying "Submitted". A 
 - Try clicking on the Review Submission button without entering information like the comment. Error popups should appear saying you need that information.
 - Try clicking on the Review Submission button with genes or Pubmed IDs that aren't accepted entered
 - Try different types of entries for the keywords under the annotation section. See what pops up in the dropdown menu
+- Try leaving the submission page and coming back. The information should still be entered into the fields
