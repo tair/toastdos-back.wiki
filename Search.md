@@ -1,5 +1,5 @@
 # Results
-At the end of this test, the user should be able to search a submitter name and see annotations that were submitted by that user
+At the end of this test, the user should be able to search a string and see annotations that contain that string in them somewhere
 
 # Pre-conditions
 1. The user is on the website
