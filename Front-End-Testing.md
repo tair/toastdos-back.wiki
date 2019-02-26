@@ -1,12 +1,28 @@
-# Front-End Testing
-Below are links to testing different functionality in the front-end.  Each link should bring you to steps to follow.
+# Instructions
+Below are links to testing different functionality in the front-end. Each link should bring you to steps to follow.  
+These links give basic examples of what functionality there is, but the tester is encouraged to try their own steps once they are familiar with the functionality. Example values are given in the steps, but try different values as well.
 
+# Categories
 ## Submission
-- [Submit a basic annotation](
+- [Submit a Basic Molecular Function Annotation]
+- [Submit a Basic Biological Process Annotation]
+- [Submit a Basic Subcellular Location Annotation]
+- [Submit a Basic Anatomical Location Annotation]
+- [Submit a Basic Temporal Expression Annotation]
+- [Submit a Basic Protein Interaction Annotation]
+- [Submit a Basic Comment Annotation]
+- [Submit a Complex Annotation]
 
 ## Curation
+- [Curate an Annotation]
 
 ## Exporting
+- [Downloading All Data]
 
 ## Search
-
+- [Search by Submitter]
+- [Search by Gene]
+- [Search by Keyword]
+- [Search by Taxonomy]
+- [Search by Pubmed ID]
+- [Exporting Searched Data]
