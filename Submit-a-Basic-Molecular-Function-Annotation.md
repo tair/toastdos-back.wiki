@@ -23,7 +23,7 @@ The gene you entered should be the only gene available
 8. Enter "muta" into the Molecular Function (GO Function) textbox.  Select a dropdown item  
 Suggested items should drop down that contain the sub-string "muta" in them. The selected item should be displayed in the textbox
 9. Enter "manual" into the Method textbox.  Select a dropdown item  
-Suggested items should drop down that contain the sub-string "muta" in them. The selected item should be displayed in the textbox
+Suggested items should drop down that contain the sub-string "manual" in them. The selected item should be displayed in the textbox
 10. Click Review Submission at the bottom  
 The form turns into a shortened version with all the information you entered listed. The information should be correct. There should be links to information pages in the Annotations section
 11. Click Submit Annotations  
