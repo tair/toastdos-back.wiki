@@ -4,6 +4,10 @@ These links give basic examples of what functionality there is, but the tester i
  - [Test Template](https://github.com/tair/toastdos-back/wiki/Test-Template)
 
 # Categories
+## Authentication
+- [Login to Orcid]
+- [Logout of Orcid]
+
 ## Submission
 - [Submit a Basic Molecular Function Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Molecular-Function-Annotation)
 - [Submit a Basic Biological Process Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Biological-Process-Annotation)
