@@ -18,3 +18,4 @@ Any annotations that contain both strings in the way typed will show up
 # Suggested Extra Steps
 - Try many variations of things typed into the search bar
 - Make sure that the annotations appearing have the substring entered in some shape or form
+- Test this both logged in and logged out, as it should work for both
