@@ -21,4 +21,4 @@ These links give basic examples of what functionality there is, but the tester i
 
 ## Search
 - [Search for Annotations](https://github.com/tair/toastdos-back/wiki/Search)
-- [Exporting Searched Data]
+- [Exporting Searched Data](https://github.com/tair/toastdos-back/wiki/Exporting-Searched-Data)
