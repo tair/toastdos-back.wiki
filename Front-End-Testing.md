@@ -17,7 +17,7 @@ These links give basic examples of what functionality there is, but the tester i
 - [Curate a Submission](https://github.com/tair/toastdos-back/wiki/Curate-a-Submission)
 
 ## Exporting
-- [Downloading All Data]
+- [Downloading All Data](https://github.com/tair/toastdos-back/wiki/Downloading-All-Data)
 
 ## Search
 - [Search by Submitter]
