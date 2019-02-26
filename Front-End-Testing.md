@@ -11,10 +11,10 @@ These links give basic examples of what functionality there is, but the tester i
 - [Submit a Basic Temporal Expression Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Temporal-Expression-Annotation)
 - [Submit a Basic Protein Interaction Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Protein-Interaction-Annotation)
 - [Submit a Basic Comment Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Basic-Comment-Annotation)
-- [Submit a Complex Annotation](https://github.com/tair/toastdos-back/wiki/Submit-a-Complex-Annotation)
+- [Submit a Complex Submission](https://github.com/tair/toastdos-back/wiki/Submit-a-Complex-Submission)
 
 ## Curation
-- [Curate an Annotation]
+- [Curate a Submission]
 
 ## Exporting
 - [Downloading All Data]
