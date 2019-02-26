@@ -16,3 +16,4 @@ A file name reviewedGOPOAnnotations.gaf is downloaded and contains all of the ap
 
 # Suggested Extra Steps
 - Add two new submissions and curate one of them as approved. Wait a day. The approved submission should appear in the files but the one that still needs to be curated should not.
+- Test this when both logged in and logged out, as it should work for both.
