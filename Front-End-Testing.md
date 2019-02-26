@@ -20,9 +20,5 @@ These links give basic examples of what functionality there is, but the tester i
 - [Downloading All Data](https://github.com/tair/toastdos-back/wiki/Downloading-All-Data)
 
 ## Search
-- [Search by Submitter]
-- [Search by Gene]
-- [Search by Keyword]
-- [Search by Taxonomy]
-- [Search by Pubmed ID]
+- [Search for Annotations](https://github.com/tair/toastdos-back/wiki/Search)
 - [Exporting Searched Data]
