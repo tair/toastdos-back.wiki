@@ -26,3 +26,6 @@ Welcome to the GOAT (previously known as toastdos) wiki!
 ### Project tracking
 - [Project Tracking](https://github.com/tair/toastdos-back/wiki/Project-Tracking)
 - [Pull Requests](https://github.com/tair/toastdos-back/wiki/Pull-Requests)
+
+### Testing
+- [Front-End Testing]
