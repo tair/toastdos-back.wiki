@@ -47,3 +47,8 @@ Suggested items should drop down that contain the sub-string "manual" in them. T
 The form turns into a shortened version with all the information you entered listed. The information should be correct. There should be links to information pages in the Annotations section
 19. Click Submit Annotations  
 A green textbox should appear at the top with a checkmark saying "Submitted". A green button should appear saying "Start New Submission". The annotation should appear in the curation section.
+
+# Suggested Extra Steps
+- Try clicking on the Review Submission button without entering information like the comment. Error popups should appear saying you need that information.
+- Try clicking on the Review Submission button with genes or Pubmed IDs that aren't accepted entered
+- Try leaving the submission page and coming back. The information should still be entered into the fields
