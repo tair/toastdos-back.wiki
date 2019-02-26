@@ -20,7 +20,7 @@ The text should enter correctly
 Subcellular Location should now be selected. The displayed fields below should be Gene, Subcellular Location (Go Component), and Method
 7. Click on the Gene dropdown and select the gene you entered  
 The gene you entered should be the only gene available
-8. Enter "muta" into the Molecular Function (GO Function) textbox.  Select a dropdown item  
+8. Enter "muta" into the Subcellular Location (GO Component) textbox.  Select a dropdown item  
 Suggested items should drop down that contain the sub-string "muta" in them. The selected item should be displayed in the textbox
 9. Enter "manual" into the Method textbox.  Select a dropdown item  
 Suggested items should drop down that contain the sub-string "manual" in them. The selected item should be displayed in the textbox
