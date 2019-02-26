@@ -5,11 +5,16 @@ At the end of this test, the user should be able to search a submitter name and 
 1. The user is on the website
 
 # Notes
-A substring entered can bring up annotations where that substring appears in any part of it. So typing in "N" for "Nick" may also bring up other annotations with the letter "N" in other sections of it.
+The search works by looking up strings separated by a space.  So typing Mutate Arabidopsis will search for annotations that contain "Mutate" or "Arabidposis".  Combining multiple words in quotes like "John King" will only bring up annotations that contain the whole string of John King.
 
 # Steps
-1. Type in the name of a user that has submitted annotations  
-Any annotations submitted by that user will appear in the chart with relevant information displayed. 
+1. Type in a string to the search bar  
+Any annotations with that substring will appear in the chart with relevant information displayed. 
+2. Type in a space and then another string  
+Any annotations that contain either the first string or the second string in the search bar will show up
+3. Type in quotes around both strings  
+Any annotations that contain both strings in the way typed will show up
 
 # Suggested Extra Steps
+- Try many variations of things typed into the search bar
 - Make sure that the annotations appearing have the substring entered in some shape or form
