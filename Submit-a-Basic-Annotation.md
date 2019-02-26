@@ -6,6 +6,8 @@ At the end of this test, there should be a successfully submitted annotation wit
 2. The user is signed in
 
 # Steps
-1. Click on the "Submission" link at the top\n
+1. Click on the "Submission" link at the top
+***
+
      User should now be at http://toastdos.phoenixbioinformatics.org/submission
 2. 
