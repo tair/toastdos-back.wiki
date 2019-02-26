@@ -14,7 +14,7 @@ These links give basic examples of what functionality there is, but the tester i
 - [Submit a Complex Submission](https://github.com/tair/toastdos-back/wiki/Submit-a-Complex-Submission)
 
 ## Curation
-- [Curate a Submission]
+- [Curate a Submission](https://github.com/tair/toastdos-back/wiki/Curate-a-Submission)
 
 ## Exporting
 - [Downloading All Data]
