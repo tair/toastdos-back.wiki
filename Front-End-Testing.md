@@ -1,6 +1,7 @@
 # Instructions
 Below are links to testing different functionality in the front-end. Each link should bring you to steps to follow.  
 These links give basic examples of what functionality there is, but the tester is encouraged to try their own steps once they are familiar with the functionality. Example values are given in the steps, but try different values as well.
+ - [Test Template](https://github.com/tair/toastdos-back/wiki/Test-Template)
 
 # Categories
 ## Submission
