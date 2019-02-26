@@ -7,7 +7,7 @@ At the end of this test, there should be a successfully submitted annotation wit
 
 # Steps
 1. Click on the "Submission" link at the top  
-          User should now be at http://toastdos.phoenixbioinformatics.org/submission
+User should now be at http://toastdos.phoenixbioinformatics.org/submission
 2. Enter "23415" into the publication ID textbox  
           The box to the right of the textbox should display a green check. The textboxes underneath should display "Stimulation of brain acetyl-CoA hydrolase by ATP and ATP analogues." in the Title and "Matsuda T" in the Author
 3. Enter "AT2G23380" into the Locus 1 textbox  
