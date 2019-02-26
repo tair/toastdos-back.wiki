@@ -2,7 +2,7 @@
 At the end of this test, the submission should be fully curated with no errors.
 
 # Pre-conditions
-1. The user is on http://toastdos.phoenixbioinformatics.org
+1. The user is on the website
 2. The user is signed in 
 3. The user has curation access
 
