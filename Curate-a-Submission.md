@@ -32,3 +32,4 @@ The user is brought back to the lists of submissions. If all annotations were ma
 - Try denying some annotations and accepting others. Mix it up to make sure it saves correctly
 - Try only curating a section of the annotations in a submission to see if the data saves
 - Try updating a fully curated submission in the review section to see if the data saves
+- Try updating information inside the submission and saving the curation. See if the submission is updated after going back.
