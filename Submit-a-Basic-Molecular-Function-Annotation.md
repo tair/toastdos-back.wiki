@@ -23,9 +23,10 @@ The gene you entered should be the only gene available
 8. Enter "muta" into the Molecular Function (GO Function) textbox.  Select a dropdown item  
 Suggested items should drop down that contain the sub-string "muta" in them. The selected item should be displayed in the textbox
 9. Enter "manual" into the Method textbox.  Select a dropdown item  
-Suggested items should drop down that contain the sub-string "manual" in them. The selected item should be displayed in the textbox
+Suggested items should drop down that contain the sub-string "manual" in them. The selected item should be displayed in the textbox. **NOTE** the default behavior for the methods selection is a RESTRICTED set of methods (that there should ONLY be methods that have manual annotation phrase in them).
 10. Click Review Submission at the bottom  
-The form turns into a shortened version with all the information you entered listed. The information should be correct. There should be links to information pages in the Annotations section
+The form returns a shortened version of the annotation display with all the information you entered listed. The information should be displayed showing the correct gene name; qualifier (e.g. located in), the GO term and the GO ID (which should also link out to the AMIGO database, GO evidence long form (e.g. inferred from direct assay) and GO evidence code (e.g. IDA), ECO evidence method and ECO ID (as a link out to the ECO website). There should be links to information pages in the Annotations section
+
 11. Click Submit Annotations  
 A green textbox should appear at the top with a checkmark saying "Submitted". A green button should appear saying "Start New Submission". The annotation should appear in the curation section.
 
