@@ -1,6 +1,6 @@
 # Results
 At the end of this test, there should be a successfully submitted annotation with no errors.
-
+# relevant expected behavior images can be found in issue #339
 # Pre-conditions
 1. The user is on the website
 2. The user is signed in
