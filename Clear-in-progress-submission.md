@@ -1,6 +1,8 @@
 # Results
 The expected result is that when a user (submitter or curator) is logged in and viewing an in progress submission (their OWN submission), clicking RESET form should clear ALL of the data from the form.
 
+# Relevant images can be found in this issue #335
+
 # Pre-conditions
 1. User is logged in as either curator or submitter role
 2. User has a previous submission that is in progress (i.e. not submitted)
