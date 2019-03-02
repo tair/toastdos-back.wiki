@@ -13,12 +13,20 @@ The default evidence with relationship should be OR.
 One IGI or IPI annotation can have 1 or more evidence with
 
 # Steps
-1. The steps to follow  
-This section lists the step to follow in the number and then the result the user should see beneath it.
-2. Each step has two empty spaces after it to create a line break   
-This gives extra readability and separates the step and the result
-3. Ex: Click on the button labeled "Submit"  
-The user will see a summary of the submission they made displayed on the screen with correct information
+1. Enter in PMID 30589221
+Title is 'A methylated ..., Author is Zhao, QQ  
+2. Enter in Gene ID #1 AT2G01710 , #2 AT1G62970  
+Add at least two genes as the first gene probably interacts with the second. IT IS NOT REQUIRED TO ADD GENE SYMBOL/NAME   
+3. Add an annotation
+* Choose type biological process  
+* Choose gene "AT2G01710"
+* Enter in term "regulation of leaf formation'
+* Enter in evidence "genetic interaction evidence used in manual assertion"  
+4. Enter data for  interacting gene into evidence with (AT1G62970)
+After selecting the relevant method in step 3,  a new field should display for the same annotation 'Evidence with', that field accepts a gene ID (identical rules to the gene ids entered above). Entering the gene ID should trigger similar validation as in step 2.
+5. ADDITIONAL TEST. Add a second interactor to the annotation by clicking [+ Evidence With] button.
+Choose relation OR and enter in the second interacting gene ID (AT5G04940)  
+6. Review and submit
 
 # Suggested Extra Steps
 - These are suggestions on what else the user can do to test this functionality
