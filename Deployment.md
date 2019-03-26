@@ -73,6 +73,8 @@ to setup all the PostgreSQL db use the knex migration tools
 
 in the home directory of the backend where the knexfile lives
 
+`export NODE_ENV=production`
+
 `export DBHOST=connection endpoint`
 
 `export DBPORT=port number`
