@@ -53,23 +53,42 @@ Start it with `sudo systemctl start toastdos-back`.
 
 
 -------------Ian's work so far----------
+
 go to amazon RDS and create a new PostgreSQL
+
 remember all the info you need to know:
+
     connection endpoint
+
     port number
+
     database name
+
     username
+
     password
 
+
 to setup all the PostgreSQL db use the knex migration tools
+
 in the home directory of the backend where the knexfile lives
+
 `export DBHOST=connection endpoint`
+
 `export DBPORT=port number`
+
 `export DBNAME=database name`
+
 `export DBUSER=username`
+
 `export DBPASSWORD=password`
 
+
 then run
+
 `npm install`
+
 `npm run migrate`
+
 `npm exec knex seed:run`
+
