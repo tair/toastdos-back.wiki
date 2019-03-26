@@ -94,3 +94,4 @@ then run
 
 `npm exec knex seed:run`
 
+to populate the keywords section of the database manually run `app/services/obo_importer/cli.js`
