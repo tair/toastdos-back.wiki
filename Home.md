@@ -17,7 +17,7 @@ Welcome to the GOAT (previously known as toastdos) wiki!
 - [Authentication Middleware](https://github.com/tair/toastdos-back/wiki/Authentication-Middleware)
 - [Submission Format](https://github.com/tair/toastdos-back/wiki/Submission-Format)
 - [Logging](https://github.com/tair/toastdos-back/wiki/Logging)
-- [File Directory](https://github.com/tair/toastdos-back/wiki/File-Directory)
+- [File Directory Explanations](https://github.com/tair/toastdos-back/wiki/File-Directory)
 
 ### Tools
 - [package.json scripts](https://github.com/tair/toastdos-back/wiki/package.json-scripts)
