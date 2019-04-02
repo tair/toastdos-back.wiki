@@ -1,4 +1,4 @@
 Base Directory
-* [toastdos-back](https://github.com/tair/toastdos-back/wiki/Toastdos-Backend-Directory)  
-* toastdos-front  
-* [resources](https://github.com/tair/toastdos-back/wiki/Resources-Directory)  
+* [toastdos-back](https://github.com/tair/toastdos-back/wiki/Toastdos-Backend-Directory) - contains all of the backend server files  
+* toastdos-front - contains all of the frontend server files  
+* [resources](https://github.com/tair/toastdos-back/wiki/Resources-Directory) - contains information files and authentication files used by both servers 
