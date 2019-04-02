@@ -1,20 +1,19 @@
-* toastdos-back
-    * app
-    * bin
-    * config
-    * logs
-    * migrations
-    * node_modules
-    * public
-    * scripts
-    * seeds
-    * server-scripts
-    * test
-    * appspec.yml
-    * database.sqlite3
-    * jsdoc.json
-    * knexfile.js
-    * LICENSE
-    * package.json
-    * package-lock.json
-    * README.md
+* app
+* bin
+* config
+* logs
+* migrations
+* node_modules
+* public
+* scripts
+* seeds
+* server-scripts
+* test
+* appspec.yml
+* database.sqlite3
+* jsdoc.json
+* knexfile.js
+* LICENSE
+* package.json
+* package-lock.json
+* README.md
