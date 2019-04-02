@@ -1,5 +1,24 @@
 Base Directory
-* toastdos-back  
+* [toastdos-back](https://github.com/tair/toastdos-back/wiki/toastdos-back-Directory)  
+    * app
+    * bin
+    * config
+    * logs
+    * migrations
+    * node_modules
+    * public
+    * scripts
+    * seeds
+    * server-scripts
+    * test
+    * appspec.yml
+    * database.sqlite3
+    * jsdoc.json
+    * knexfile.js
+    * LICENSE
+    * package.json
+    * package-lock.json
+    * README.md
 * toastdos-front  
 * resources  
     * ecomap
