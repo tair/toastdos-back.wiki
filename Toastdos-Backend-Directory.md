@@ -1,4 +1,4 @@
-* app
+* [app](https://github.com/tair/toastdos-back/wiki/Backend-App-Directory) - contains the main logic of the backend
 * [bin](https://github.com/tair/toastdos-back/wiki/Backend-Bin-Directory) - contains configuration information for starting
 * [config](https://github.com/tair/toastdos-back/wiki/Backend-Config-Directory) - contains configuration infromation for environments
 * [logs](https://github.com/tair/toastdos-back/wiki/Backend-Logs-Directory) - contains error logs for different environments
