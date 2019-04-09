@@ -1,1 +1,1 @@
-a
+* www - file that contains startup and port settings
