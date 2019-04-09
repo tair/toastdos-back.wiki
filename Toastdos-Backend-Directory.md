@@ -6,9 +6,9 @@
 * node_modules - directory containing node module informations
 * public - contains public information, currently just a style sheet
 * [scripts](https://github.com/tair/toastdos-back/wiki/Backend-Script-Directory) - contains various scripts to set up the backend
-* seeds
-* server-scripts
-* test
+* seeds - contains information needed to seed backend, holds scripts to seed it
+* server-scripts - contains final commands to run server
+* [test](https://github.com/tair/toastdos-back/wiki/Backend-Test-Directory) - contains test files
 * appspec.yml
 * database.sqlite3
 * jsdoc.json
