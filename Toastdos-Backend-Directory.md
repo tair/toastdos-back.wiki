@@ -10,10 +10,9 @@
 * server-scripts - contains final commands to run server
 * [test](https://github.com/tair/toastdos-back/wiki/Backend-Test-Directory) - contains test files
 * appspec.yml
-* database.sqlite3
+* database.sqlite3 - the local database that stores the information
 * jsdoc.json
-* knexfile.js
-* LICENSE
-* package.json
-* package-lock.json
-* README.md
+* knexfile.js - file that contains connection information for the different environments of the server
+* LICENSE - license of proper use of this information
+* package.json - file that details the dependencies of this 
+* README.md - basic readme for the repository
