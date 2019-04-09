@@ -1,5 +1,5 @@
 * app
-* bin
+* [bin](https://github.com/tair/toastdos-back/wiki/Backend-Bin-Directory)
 * config
 * logs
 * migrations
