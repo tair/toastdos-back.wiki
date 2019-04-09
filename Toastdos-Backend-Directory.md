@@ -1,11 +1,11 @@
 * app
-* [bin](https://github.com/tair/toastdos-back/wiki/Backend-Bin-Directory)
-* config
-* logs
-* migrations
-* node_modules
-* public
-* scripts
+* [bin](https://github.com/tair/toastdos-back/wiki/Backend-Bin-Directory) - contains configuration information for starting
+* [config](https://github.com/tair/toastdos-back/wiki/Backend-Config-Directory) - contains configuration infromation for environments
+* [logs](https://github.com/tair/toastdos-back/wiki/Backend-Logs-Directory) - contains error logs for different environments
+* migrations - directory containing commands to drop and create tables of pre-filled information
+* node_modules - directory containing node module informations
+* public - contains public information, currently just a style sheet
+* [scripts](https://github.com/tair/toastdos-back/wiki/Backend-Script-Directory) - contains various scripts to set up the backend
 * seeds
 * server-scripts
 * test
