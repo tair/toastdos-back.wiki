@@ -1,47 +1,56 @@
-Deploying GOAT is a relatively simple process. GOAT is automatically deployed from the `development` branch to an AWS EC2 instance via Travis CI.
+Deploying GOAT is a relatively simple process. 
 
 ### Deploying changes
-To deploy changes, merge into the `development` branch on either `toastdos-front` or `toastdos-back`, and the front-end or back-end will be deployed correspondingly.
 
-[Travis CI](https://travis-ci.org/tair/) will run the tests/build as described in the `.travis.yml` files in each repository and will deploy to AWS if everything passed and it is on the `development` branch. For more information see the [Travis documentation](https://docs.travis-ci.com/user/for-beginners).
+To create a new front end deployment location, edit the information the the s3Deploy jenkins job,
 
-The AWS deployment happens in three stages.
-1. The files necessary for deployment are uploaded by Travis to [AWS S3](https://aws.amazon.com/s3/).
-1. Next, Travis initiates an [AWS CodeDeploy](https://aws.amazon.com/codedeploy/) deployment using the files deployed to the S3 bucket in the previous step.
-1. From this point, CodeDeploy will automate the deployment on the AWS EC2 instance as defined in the `appspec.yml` file in the deployed repository.
-   * Currently the only hook defined for each repository is the `after-install` script located in the `server-scripts` directory. 
-   * Travis is configured to wait to receive the deployment status from CodeDeploy before considering the deployment complete. 
-      * Note that a successful status from CodeDeploy only indicates that everything was run successfully, not necessarily that everything in the deployment completed correctly. To debug an issue should it arise, either trigger a new deployment with fixes or ssh into the EC2 instance to resolve the issue.
+**you need to enter:**
 
-Information about the Travis builds can be quickly accessed by navigating to the Travis build tag on the README of each repository.
+Base URL of the back end api,
 
-### Server Structure
+Orcid ID login Redirect URL (obtained from OrcidID site)
 
-If you SSH into the server you'll see a few files and directories in the `ec2-user` home directory. These are used as part of the deployment process. What they mean and their role in the deployments is explained here.
+AWS API info including secret
 
-* **db_env_vars**
-  * This is a text file that contains the values of the environment variables that the server reads from to connect to the database. The database is provided by the AWS RDS service. The host, port, user, and database name are defined here. If you want to manually run any scripts that touch the database, make sure you `source` this file to set the proper variables.
-* **backend-deployment/**
-  * This is where the backend is deployed, changing files in this directory may affect the backend instance currently running so use caution if you need to modify anything in this directory.
-    * If you need to run scripts for the backend, this is where you run them from.
-* **codedeploy-landingpad/**
-  * This folder contains the drop locations for the files to deployed by CodeDeploy. The `after-install` scripts expect the deployment files to be in the corresponding directories for front and back.
-  * **front/**
-    * This is where the front-end files taken from S3 are placed by CodeDeploy.
-  * **back/**
-    * This is where the back-end files taken from S3 are placed by CodeDeploy.
-* **resources/**
-  * This folder contains the resource files (configuration, etc.) which persist across deployments.
+S3 bucket url to deploy to
+
+
 
 ### Managing the Deployed Instances
+Frontend code is deployed from a public s3 bucket and routed using AWS CloudFront That is because the frontend is served as "compiled" static files in production, CloudFront is used to handle angular's Router module and allow `yoursitesname/search` or other extensions to work
 
-The frontend is built by Travis, and the resulting static files are copied to an nginx web root by the CodeDeploy `after-install` script. That is because the frontend is served as "compiled" static files in production.
+#### S3 and CloudFront configuration
 
-#### Nginx configuration
+s3 bucket that contains your static files needs to be public, 
+the permission below will do this:
 
-The configuration for Nginx is located at `/etc/nginx/conf.d/toastdos.conf `. Here you'll see the configuration for both the static front and, and the proxy that handles request forwarding to the backend. If you're familiar with NGINX configuration this should be self explanatory, otherwise consult the [NGINX Docs](https://nginx.org/en/docs/) to learn what each of the configuration options is doing. In the current deployment api shouldn't have to touch these files, but that is where they are located should the need come up.
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::toastdos-staging/*"
+        }
+    ]
+}
+```
 
-#### Systemd
+A Web Distribution on Cloudfront will handle CNAME and routing once a distribution is created it will work with any code in the linked s3 bucket.
+
+**the main info that is needed to create a correct Cloudfront distribution is:**
+
+the S3 bucket name with your static files this is the Origin Domain Name in the distribution,
+
+Folder within the S3 bucket that your index.html is in (if applicable) this is the Path 
+
+Lastly set the Default Root Object to index.html
+
+
+### Systemd
 
 The backend is managed as a service under systemd. The unit file for configuring how systemd managed is can be found at `/etc/systemd/user/toastdos-back.service`. If any of the production database variables need to be changed, edit them here.
 
@@ -52,7 +61,7 @@ Stop it with `sudo systemctl stop toastdos-back`.
 Start it with `sudo systemctl start toastdos-back`.
 
 
--------------Ian's work so far----------
+## Database Setup and connection
 
 go to amazon RDS and create a new PostgreSQL
 
