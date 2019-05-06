@@ -22,11 +22,12 @@ Biological Process should now be selected. The displayed fields below should be 
 The gene you entered should be the only gene available
 8. Enter "muta" into the Biological Process (Go Process) textbox.  Select a dropdown item  
 Suggested items should drop down that contain the sub-string "muta" in them. The selected item should be displayed in the textbox
-9. Enter "manual" into the Method textbox.  Select a dropdown item  
-Suggested items should drop down that contain the sub-string "manual" in them. The selected item should be displayed in the textbox
-10. Click Review Submission at the bottom  
+9. Enter "double mutant" into the Method textbox.  Select a dropdown item  
+Suggested items should drop down that contain the sub-string "double mutant" in them. The selected item should be displayed in the textbox.  The selected item should be "double mutant phenotypic evidence used in manual assertion"
+10. Ensure that the "Evidence With" field is displayed.  Enter in a valid gene information item into it
+11. Click Review Submission at the bottom  
 The form turns into a shortened version with all the information you entered listed. The information should be correct. There should be links to information pages in the Annotations section
-11. Click Submit Annotations  
+12. Click Submit Annotations  
 A green textbox should appear at the top with a checkmark saying "Submitted". A green button should appear saying "Start New Submission". The annotation should appear in the curation section.
 
 # Suggested Extra Steps
