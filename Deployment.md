@@ -49,6 +49,8 @@ Folder within the S3 bucket that your index.html is in (if applicable) this is t
 
 Lastly set the Default Root Object to index.html
 
+Allow the distribution to use all rest operations (POST, GET, ect.)
+
 
 ### Systemd
 
