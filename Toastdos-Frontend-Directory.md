@@ -1,10 +1,10 @@
-* e2e
-* node_modules
-* src
-* angular.json
+* e2e - contains tests in Angular, currently not implemented
+* node_modules - All code for the node modules
+* src - the main working directory of the code
+* angular.json - contains Angular configuration data
 * LICENSE
-* package.json
+* package.json - contains package configuration data
 * package-lock.json
-* README.md
+* README.md - contains instructions on commands to work with angular
 * tsconfig.json
 * tslint.json
